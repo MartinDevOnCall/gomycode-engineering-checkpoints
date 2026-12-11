@@ -1,0 +1,38 @@
+name: Measure framework DOM performance
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'dom-benchmark/**'
+      - '.github/workflows/dom-study.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build production bundles
+        working-directory: dom-benchmark
+        run: |
+          if test -f package-lock.json; then npm ci; else npm install; fi
+          npm run build
+      - name: Measure, validate and summarize
+        working-directory: dom-benchmark
+        run: |
+          npx playwright install --with-deps chromium
+          npm run measure
+          cat RESULTS.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish measured results on main
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dom-benchmark/RESULTS.md dom-benchmark/samples.json dom-benchmark/package-lock.json
+          git diff --cached --quiet || git commit -m "Record DOM benchmark measurements"
+          git push origin HEAD:main
