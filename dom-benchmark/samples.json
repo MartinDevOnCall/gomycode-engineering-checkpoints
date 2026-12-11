@@ -1,0 +1,702 @@
+[
+  {
+    "round": 0,
+    "framework": "Angular",
+    "size": 100,
+    "render": 5.7000000000116415,
+    "update": 1.099999999976717,
+    "remove": 0.9000000000232831
+  },
+  {
+    "round": 0,
+    "framework": "Angular",
+    "size": 500,
+    "render": 22.599999999976717,
+    "update": 1.3999999999650754,
+    "remove": 1.5
+  },
+  {
+    "round": 0,
+    "framework": "Angular",
+    "size": 1000,
+    "render": 40.09999999997672,
+    "update": 1.5,
+    "remove": 1.3000000000465661,
+    "heapMiB": 1.0899810791015625
+  },
+  {
+    "round": 0,
+    "framework": "Vue",
+    "size": 100,
+    "render": 4.2999999999883585,
+    "update": 1.5,
+    "remove": 0.5999999999767169
+  },
+  {
+    "round": 0,
+    "framework": "Vue",
+    "size": 500,
+    "render": 17.399999999965075,
+    "update": 2.2999999999883585,
+    "remove": 1.7000000000116415
+  },
+  {
+    "round": 0,
+    "framework": "Vue",
+    "size": 1000,
+    "render": 35.20000000001164,
+    "update": 3.800000000046566,
+    "remove": 2.7999999999883585,
+    "heapMiB": 1.0324668884277344
+  },
+  {
+    "round": 0,
+    "framework": "Svelte",
+    "size": 100,
+    "render": 3.599999999976717,
+    "update": 0.8000000000465661,
+    "remove": 0.3999999999650754
+  },
+  {
+    "round": 0,
+    "framework": "Svelte",
+    "size": 500,
+    "render": 17.400000000023283,
+    "update": 1.3999999999650754,
+    "remove": 0.8999999999650754
+  },
+  {
+    "round": 0,
+    "framework": "Svelte",
+    "size": 1000,
+    "render": 37,
+    "update": 1.400000000023283,
+    "remove": 1,
+    "heapMiB": 0.6314201354980469
+  },
+  {
+    "round": 0,
+    "framework": "React",
+    "size": 100,
+    "render": 9.100000000034925,
+    "update": 1.7000000000116415,
+    "remove": 1.2999999999883585
+  },
+  {
+    "round": 0,
+    "framework": "React",
+    "size": 500,
+    "render": 19.899999999965075,
+    "update": 8.899999999965075,
+    "remove": 2
+  },
+  {
+    "round": 0,
+    "framework": "React",
+    "size": 1000,
+    "render": 39.899999999965075,
+    "update": 13.5,
+    "remove": 7,
+    "heapMiB": 2.5375595092773438
+  },
+  {
+    "round": 1,
+    "framework": "Vue",
+    "size": 100,
+    "render": 4.2000000000116415,
+    "update": 1.6000000000349246,
+    "remove": 0.8999999999650754
+  },
+  {
+    "round": 1,
+    "framework": "Vue",
+    "size": 500,
+    "render": 17.20000000001164,
+    "update": 2.400000000023283,
+    "remove": 1.7000000000116415
+  },
+  {
+    "round": 1,
+    "framework": "Vue",
+    "size": 1000,
+    "render": 35.09999999997672,
+    "update": 5,
+    "remove": 3,
+    "heapMiB": 1.0370140075683594
+  },
+  {
+    "round": 1,
+    "framework": "Svelte",
+    "size": 100,
+    "render": 3.7000000000116415,
+    "update": 0.7999999999883585,
+    "remove": 0.3999999999650754
+  },
+  {
+    "round": 1,
+    "framework": "Svelte",
+    "size": 500,
+    "render": 18.099999999976717,
+    "update": 1.5,
+    "remove": 1.1000000000349246
+  },
+  {
+    "round": 1,
+    "framework": "Svelte",
+    "size": 1000,
+    "render": 37.70000000001164,
+    "update": 2.7000000000116415,
+    "remove": 1.6000000000349246,
+    "heapMiB": 0.6302871704101562
+  },
+  {
+    "round": 1,
+    "framework": "React",
+    "size": 100,
+    "render": 8.899999999965075,
+    "update": 1.3999999999650754,
+    "remove": 1
+  },
+  {
+    "round": 1,
+    "framework": "React",
+    "size": 500,
+    "render": 23.900000000023283,
+    "update": 9.100000000034925,
+    "remove": 2.2999999999883585
+  },
+  {
+    "round": 1,
+    "framework": "React",
+    "size": 1000,
+    "render": 41,
+    "update": 12.399999999965075,
+    "remove": 3.400000000023283,
+    "heapMiB": 2.5375442504882812
+  },
+  {
+    "round": 1,
+    "framework": "Angular",
+    "size": 100,
+    "render": 5.5,
+    "update": 1,
+    "remove": 0.8999999999650754
+  },
+  {
+    "round": 1,
+    "framework": "Angular",
+    "size": 500,
+    "render": 21.599999999976717,
+    "update": 1.2999999999883585,
+    "remove": 1.2999999999883585
+  },
+  {
+    "round": 1,
+    "framework": "Angular",
+    "size": 1000,
+    "render": 40.79999999998836,
+    "update": 1.599999999976717,
+    "remove": 1.2000000000116415,
+    "heapMiB": 1.0930252075195312
+  },
+  {
+    "round": 2,
+    "framework": "Svelte",
+    "size": 100,
+    "render": 3.5,
+    "update": 0.9000000000232831,
+    "remove": 0.3999999999650754
+  },
+  {
+    "round": 2,
+    "framework": "Svelte",
+    "size": 500,
+    "render": 17.900000000023283,
+    "update": 1.599999999976717,
+    "remove": 1.400000000023283
+  },
+  {
+    "round": 2,
+    "framework": "Svelte",
+    "size": 1000,
+    "render": 37.59999999997672,
+    "update": 2.300000000046566,
+    "remove": 1.8999999999650754,
+    "heapMiB": 0.6313896179199219
+  },
+  {
+    "round": 2,
+    "framework": "React",
+    "size": 100,
+    "render": 8.700000000011642,
+    "update": 1.7999999999883585,
+    "remove": 1.2000000000116415
+  },
+  {
+    "round": 2,
+    "framework": "React",
+    "size": 500,
+    "render": 20,
+    "update": 8.700000000011642,
+    "remove": 2.1000000000349246
+  },
+  {
+    "round": 2,
+    "framework": "React",
+    "size": 1000,
+    "render": 40,
+    "update": 12.700000000011642,
+    "remove": 6.599999999976717,
+    "heapMiB": 2.5375595092773438
+  },
+  {
+    "round": 2,
+    "framework": "Angular",
+    "size": 100,
+    "render": 5.7000000000116415,
+    "update": 1.099999999976717,
+    "remove": 0.9000000000232831
+  },
+  {
+    "round": 2,
+    "framework": "Angular",
+    "size": 500,
+    "render": 23.099999999976717,
+    "update": 1.400000000023283,
+    "remove": 1.400000000023283
+  },
+  {
+    "round": 2,
+    "framework": "Angular",
+    "size": 1000,
+    "render": 40.40000000002328,
+    "update": 1.5,
+    "remove": 1.2999999999883585,
+    "heapMiB": 1.09002685546875
+  },
+  {
+    "round": 2,
+    "framework": "Vue",
+    "size": 100,
+    "render": 4,
+    "update": 1.400000000023283,
+    "remove": 0.5999999999767169
+  },
+  {
+    "round": 2,
+    "framework": "Vue",
+    "size": 500,
+    "render": 17.20000000001164,
+    "update": 2.7000000000116415,
+    "remove": 1.6000000000349246
+  },
+  {
+    "round": 2,
+    "framework": "Vue",
+    "size": 1000,
+    "render": 36,
+    "update": 3.7000000000116415,
+    "remove": 2.900000000023283,
+    "heapMiB": 1.0324668884277344
+  },
+  {
+    "round": 3,
+    "framework": "React",
+    "size": 100,
+    "render": 6.300000000046566,
+    "update": 1.8999999999650754,
+    "remove": 1.2000000000116415
+  },
+  {
+    "round": 3,
+    "framework": "React",
+    "size": 500,
+    "render": 23.20000000001164,
+    "update": 8.699999999953434,
+    "remove": 2.300000000046566
+  },
+  {
+    "round": 3,
+    "framework": "React",
+    "size": 1000,
+    "render": 39.5,
+    "update": 13,
+    "remove": 6.199999999953434,
+    "heapMiB": 2.5375709533691406
+  },
+  {
+    "round": 3,
+    "framework": "Angular",
+    "size": 100,
+    "render": 5.400000000023283,
+    "update": 0.9000000000232831,
+    "remove": 0.7999999999883585
+  },
+  {
+    "round": 3,
+    "framework": "Angular",
+    "size": 500,
+    "render": 21.599999999976717,
+    "update": 1.2999999999883585,
+    "remove": 1.400000000023283
+  },
+  {
+    "round": 3,
+    "framework": "Angular",
+    "size": 1000,
+    "render": 40.100000000034925,
+    "update": 1.5,
+    "remove": 1.2999999999883585,
+    "heapMiB": 1.0906333923339844
+  },
+  {
+    "round": 3,
+    "framework": "Vue",
+    "size": 100,
+    "render": 4.599999999976717,
+    "update": 1.599999999976717,
+    "remove": 0.7000000000116415
+  },
+  {
+    "round": 3,
+    "framework": "Vue",
+    "size": 500,
+    "render": 17.699999999953434,
+    "update": 2.2999999999883585,
+    "remove": 1.6000000000349246
+  },
+  {
+    "round": 3,
+    "framework": "Vue",
+    "size": 1000,
+    "render": 36.399999999965075,
+    "update": 4.900000000023283,
+    "remove": 2.8999999999650754,
+    "heapMiB": 1.0323638916015625
+  },
+  {
+    "round": 3,
+    "framework": "Svelte",
+    "size": 100,
+    "render": 3.400000000023283,
+    "update": 0.9000000000232831,
+    "remove": 0.3999999999650754
+  },
+  {
+    "round": 3,
+    "framework": "Svelte",
+    "size": 500,
+    "render": 17.5,
+    "update": 1.400000000023283,
+    "remove": 1
+  },
+  {
+    "round": 3,
+    "framework": "Svelte",
+    "size": 1000,
+    "render": 37.399999999965075,
+    "update": 1.3999999999650754,
+    "remove": 1.1000000000349246,
+    "heapMiB": 0.6314201354980469
+  },
+  {
+    "round": 4,
+    "framework": "Angular",
+    "size": 100,
+    "render": 5.5,
+    "update": 1.099999999976717,
+    "remove": 1
+  },
+  {
+    "round": 4,
+    "framework": "Angular",
+    "size": 500,
+    "render": 23.099999999976717,
+    "update": 1.599999999976717,
+    "remove": 1.5
+  },
+  {
+    "round": 4,
+    "framework": "Angular",
+    "size": 1000,
+    "render": 40.399999999965075,
+    "update": 1.5,
+    "remove": 1.3999999999650754,
+    "heapMiB": 1.0900306701660156
+  },
+  {
+    "round": 4,
+    "framework": "Vue",
+    "size": 100,
+    "render": 4,
+    "update": 1.6999999999534339,
+    "remove": 0.5999999999767169
+  },
+  {
+    "round": 4,
+    "framework": "Vue",
+    "size": 500,
+    "render": 17.20000000001164,
+    "update": 2.6000000000349246,
+    "remove": 1.6999999999534339
+  },
+  {
+    "round": 4,
+    "framework": "Vue",
+    "size": 1000,
+    "render": 35.20000000001164,
+    "update": 3.7000000000116415,
+    "remove": 2.7000000000116415,
+    "heapMiB": 1.0323638916015625
+  },
+  {
+    "round": 4,
+    "framework": "Svelte",
+    "size": 100,
+    "render": 3.5,
+    "update": 0.7999999999883585,
+    "remove": 0.40000000002328306
+  },
+  {
+    "round": 4,
+    "framework": "Svelte",
+    "size": 500,
+    "render": 17.70000000001164,
+    "update": 1.5,
+    "remove": 0.8000000000465661
+  },
+  {
+    "round": 4,
+    "framework": "Svelte",
+    "size": 1000,
+    "render": 37.399999999965075,
+    "update": 1.1999999999534339,
+    "remove": 1,
+    "heapMiB": 0.6313896179199219
+  },
+  {
+    "round": 4,
+    "framework": "React",
+    "size": 100,
+    "render": 9.599999999976717,
+    "update": 1.8000000000465661,
+    "remove": 1.2999999999883585
+  },
+  {
+    "round": 4,
+    "framework": "React",
+    "size": 500,
+    "render": 22.899999999965075,
+    "update": 8.399999999965075,
+    "remove": 2
+  },
+  {
+    "round": 4,
+    "framework": "React",
+    "size": 1000,
+    "render": 39.600000000034925,
+    "update": 12.599999999976717,
+    "remove": 6.7999999999883585,
+    "heapMiB": 2.537548065185547
+  },
+  {
+    "round": 5,
+    "framework": "Vue",
+    "size": 100,
+    "render": 4.100000000034925,
+    "update": 1.599999999976717,
+    "remove": 0.7000000000116415
+  },
+  {
+    "round": 5,
+    "framework": "Vue",
+    "size": 500,
+    "render": 17.29999999998836,
+    "update": 2.2000000000116415,
+    "remove": 1.6000000000349246
+  },
+  {
+    "round": 5,
+    "framework": "Vue",
+    "size": 1000,
+    "render": 35.29999999998836,
+    "update": 3.5,
+    "remove": 2.7999999999883585,
+    "heapMiB": 1.0324668884277344
+  },
+  {
+    "round": 5,
+    "framework": "Svelte",
+    "size": 100,
+    "render": 3.5,
+    "update": 0.7999999999883585,
+    "remove": 0.40000000002328306
+  },
+  {
+    "round": 5,
+    "framework": "Svelte",
+    "size": 500,
+    "render": 17.70000000001164,
+    "update": 1.400000000023283,
+    "remove": 0.9000000000232831
+  },
+  {
+    "round": 5,
+    "framework": "Svelte",
+    "size": 1000,
+    "render": 37.29999999998836,
+    "update": 1.2999999999883585,
+    "remove": 1.1000000000349246,
+    "heapMiB": 0.6314201354980469
+  },
+  {
+    "round": 5,
+    "framework": "React",
+    "size": 100,
+    "render": 9.299999999988358,
+    "update": 2,
+    "remove": 1.099999999976717
+  },
+  {
+    "round": 5,
+    "framework": "React",
+    "size": 500,
+    "render": 21.20000000001164,
+    "update": 9,
+    "remove": 2.2000000000116415
+  },
+  {
+    "round": 5,
+    "framework": "React",
+    "size": 1000,
+    "render": 40.59999999997672,
+    "update": 13.599999999976717,
+    "remove": 7.2000000000116415,
+    "heapMiB": 2.5375633239746094
+  },
+  {
+    "round": 5,
+    "framework": "Angular",
+    "size": 100,
+    "render": 5.7000000000116415,
+    "update": 1,
+    "remove": 1
+  },
+  {
+    "round": 5,
+    "framework": "Angular",
+    "size": 500,
+    "render": 22.79999999998836,
+    "update": 1.2999999999883585,
+    "remove": 1.400000000023283
+  },
+  {
+    "round": 5,
+    "framework": "Angular",
+    "size": 1000,
+    "render": 41.100000000034925,
+    "update": 1.5,
+    "remove": 1.3999999999650754,
+    "heapMiB": 1.0900306701660156
+  },
+  {
+    "round": 6,
+    "framework": "Svelte",
+    "size": 100,
+    "render": 3.400000000023283,
+    "update": 0.7999999999883585,
+    "remove": 0.40000000002328306
+  },
+  {
+    "round": 6,
+    "framework": "Svelte",
+    "size": 500,
+    "render": 17.70000000001164,
+    "update": 1.3999999999650754,
+    "remove": 0.7999999999883585
+  },
+  {
+    "round": 6,
+    "framework": "Svelte",
+    "size": 1000,
+    "render": 37.399999999965075,
+    "update": 1.2999999999883585,
+    "remove": 1,
+    "heapMiB": 0.6313896179199219
+  },
+  {
+    "round": 6,
+    "framework": "React",
+    "size": 100,
+    "render": 9.699999999953434,
+    "update": 2,
+    "remove": 1
+  },
+  {
+    "round": 6,
+    "framework": "React",
+    "size": 500,
+    "render": 20.899999999965075,
+    "update": 8.600000000034925,
+    "remove": 2.2000000000116415
+  },
+  {
+    "round": 6,
+    "framework": "React",
+    "size": 1000,
+    "render": 40.399999999965075,
+    "update": 13.099999999976717,
+    "remove": 6.899999999965075,
+    "heapMiB": 2.5375633239746094
+  },
+  {
+    "round": 6,
+    "framework": "Angular",
+    "size": 100,
+    "render": 5.5,
+    "update": 1.099999999976717,
+    "remove": 1
+  },
+  {
+    "round": 6,
+    "framework": "Angular",
+    "size": 500,
+    "render": 22.599999999976717,
+    "update": 1.3999999999650754,
+    "remove": 1.6000000000349246
+  },
+  {
+    "round": 6,
+    "framework": "Angular",
+    "size": 1000,
+    "render": 40,
+    "update": 2.199999999953434,
+    "remove": 2.2000000000116415,
+    "heapMiB": 1.0909461975097656
+  },
+  {
+    "round": 6,
+    "framework": "Vue",
+    "size": 100,
+    "render": 4.400000000023283,
+    "update": 1.400000000023283,
+    "remove": 0.7000000000116415
+  },
+  {
+    "round": 6,
+    "framework": "Vue",
+    "size": 500,
+    "render": 17.099999999976717,
+    "update": 2.2999999999883585,
+    "remove": 1.7000000000116415
+  },
+  {
+    "round": 6,
+    "framework": "Vue",
+    "size": 1000,
+    "render": 35.59999999997672,
+    "update": 3.7999999999883585,
+    "remove": 2.800000000046566,
+    "heapMiB": 1.0324668884277344
+  }
+]
