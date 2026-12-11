@@ -1,0 +1,9 @@
+{
+  "display_information": {"name":"Coursework Greeter"},
+  "features": {
+    "bot_user":{"display_name":"Coursework Greeter","always_online":false},
+    "slash_commands":[{"command":"/hello","description":"Receive a private greeting","should_escape":false}]
+  },
+  "oauth_config":{"scopes":{"bot":["chat:write","channels:history","commands"]}},
+  "settings":{"event_subscriptions":{"bot_events":["message.channels"]},"socket_mode_enabled":true,"org_deploy_enabled":false,"token_rotation_enabled":false}
+}
