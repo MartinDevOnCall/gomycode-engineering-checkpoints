@@ -2,6 +2,8 @@
 from math import isfinite
 from statistics import mean
 
+PASS_MARK = 50
+
 
 def grade(scores):
     """Return the unrounded average and a pass flag. Fifty is a pass."""
@@ -11,4 +13,4 @@ def grade(scores):
            or not 0 <= s <= 100 for s in scores):
         raise ValueError("scores must be finite numbers from 0 to 100")
     average = mean(scores)
-    return average, average >= 50
+    return average, average >= PASS_MARK
