@@ -19,3 +19,9 @@ Choosing what to test was harder than writing the averaging function. An example
 The continuous integration configuration keeps three questions separate. The compile step catches invalid Python, the style check identifies formatting issues, and the tests check behavior. A failure in one step gives a contributor a specific place to start. Running those checks on a pull request also ties the result to the version under discussion. A successful run from yesterday cannot establish that a new change still works.
 
 Branches make it possible to revise an input rule without changing the version used by the rest of the club. A small diff makes review easier: a reviewer can compare the rule, the implementation and a focused test without reading the whole project. Automated checks cannot decide whether a borderline grade ought to pass. That decision belongs in a conversation about the requirement, followed by a test that records the team's choice. For a classroom exercise, that link between a human decision and a repeatable check is more instructive than the size of the application.
+
+## Merge conflict record
+
+Two branches were cut from the same commit on main and changed the same return line in gradebook.py. [PR #2](https://github.com/MartinDevOnCall/gomycode-engineering-checkpoints/pull/2) moved the pass rule into a PASS_MARK constant and was merged first. [PR #3](https://github.com/MartinDevOnCall/gomycode-engineering-checkpoints/pull/3) gave the pass flag its own variable, and GitHub then reported that the branch had conflicts that must be resolved.
+
+The resolution keeps both changes: `passed = average >= PASS_MARK`. The merge commit is on the PR #3 branch and the coursework checks run against it. PR #3 is left open for a classmate to review before it is merged.
