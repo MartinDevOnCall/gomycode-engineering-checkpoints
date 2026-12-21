@@ -13,4 +13,5 @@ def grade(scores):
            or not 0 <= s <= 100 for s in scores):
         raise ValueError("scores must be finite numbers from 0 to 100")
     average = mean(scores)
-    return average, average >= PASS_MARK
+    passed = average >= PASS_MARK
+    return average, passed
